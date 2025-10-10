@@ -8,5 +8,8 @@ What this will evolve into, who knows. In the meantime, it's a dumping ground fo
 # Things to discuss at maintainer's meetings
 - [Agenda for (TBD)](Agenda-TBD)
 
+# Material that should be in-scope for stdlib-3.0
+- [follow the naming convention](https://github.com/agda/agda-stdlib/issues/2831#issuecomment-3344719814), where the link is to but one of the culprits
+
 # Breadcrumbs to material regarding design
-- [level of generality](https://github.com/agda/agda-stdlib/pull/2833#issuecomment-3342948460) of specific operations vs more generic implementations
+- [level of generality](https://github.com/agda/agda-stdlib/pull/2833#issuecomment-3342948460) of specific operations vs more generic implementations, subsequently made into issue #2834.
