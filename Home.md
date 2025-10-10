@@ -7,3 +7,6 @@ What this will evolve into, who knows. In the meantime, it's a dumping ground fo
 
 # Things to discuss at maintainer's meetings
 - [Agenda for (TBD)](Agenda-TBD)
+
+# Breadcrumbs to material regarding design
+- [level of generality](https://github.com/agda/agda-stdlib/pull/2833#issuecomment-3342948460) of specific operations vs more generic implementations
