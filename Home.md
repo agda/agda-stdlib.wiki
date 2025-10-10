@@ -10,6 +10,8 @@ What this will evolve into, who knows. In the meantime, it's a dumping ground fo
 
 # Material that should be in-scope for stdlib-3.0
 - [follow the naming convention](https://github.com/agda/agda-stdlib/issues/2831#issuecomment-3344719814), where the link is to but one of the culprits
+- [everything labelled `library-design`](https://github.com/agda/agda-stdlib/issues?q=state%3Aopen%20label%3A%22library-design%22); those are the open ones. 
 
 # Breadcrumbs to material regarding design
 - [level of generality](https://github.com/agda/agda-stdlib/pull/2833#issuecomment-3342948460) of specific operations vs more generic implementations, subsequently made into [issue #2834](https://github.com/agda/agda-stdlib/issues/2834).
+- [closed `library-design`](https://github.com/agda/agda-stdlib/issues?q=state%3Aclosed%20label%3A%22library-design%22) issues should help us recover past decisions and discussions.
